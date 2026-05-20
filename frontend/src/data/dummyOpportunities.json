@@ -1,0 +1,380 @@
+{
+  "opportunities": [
+    {
+      "id": "1",
+      "title": "TechCrunch Editorial Opening - AI Innovation",
+      "type": "editorial-opening",
+      "pitchSent": "2024-11-15",
+      "conversation": "2",
+      "status": "drafted",
+      "date": "2024-11-15",
+      "clientName": "TechCorp Solutions",
+      "matchedClients": [
+        {
+          "id": "1",
+          "name": "TechCorp Solutions",
+          "matchScore": 95,
+          "tags": ["Technology", "AI/ML", "Innovation"]
+        }
+      ],
+      "priority": "high",
+      "description": "TechCrunch is seeking expert commentary on AI innovation trends. Opportunity matches client expertise in technology and AI.",
+      "pitchHistory": {
+        "similarPitches": 3,
+        "lastOutcome": "accepted",
+        "lastPitchDate": "2024-10-20",
+        "pitchHistoryLink": "#pitch-history-1"
+      },
+      "assignedTo": "Sarah Johnson",
+      "source": "TechCrunch Editorial Team"
+    },
+    {
+      "id": "2",
+      "title": "Forbes Media Request - Sustainability Report",
+      "type": "media-request",
+      "pitchSent": "2024-11-14",
+      "conversation": "Contact Report",
+      "status": "sent",
+      "date": "2024-11-14",
+      "clientName": "EcoEnergy Corp",
+      "matchedClients": [
+        {
+          "id": "2",
+          "name": "EcoEnergy Corp",
+          "matchScore": 92,
+          "tags": ["Sustainability", "Environment", "Green Tech"]
+        }
+      ],
+      "priority": "high",
+      "description": "Forbes requesting sustainability reports from leading environmental companies.",
+      "pitchHistory": {
+        "similarPitches": 2,
+        "lastOutcome": "accepted",
+        "lastPitchDate": "2024-09-15",
+        "pitchHistoryLink": "#pitch-history-2"
+      },
+      "assignedTo": "Michael Chen",
+      "source": "Forbes Media Relations"
+    },
+    {
+      "id": "3",
+      "title": "The Verge Podcast Invite - Tech Trends",
+      "type": "podcast-invite",
+      "pitchSent": "2024-11-13",
+      "conversation": "1",
+      "status": "rejected",
+      "date": "2024-11-13",
+      "clientName": "Alpha Industries",
+      "matchedClients": [
+        {
+          "id": "3",
+          "name": "Alpha Industries",
+          "matchScore": 78,
+          "tags": ["Technology", "Startups"]
+        }
+      ],
+      "priority": "medium",
+      "description": "The Verge podcast seeking tech industry experts for Q4 trends discussion.",
+      "pitchHistory": {
+        "similarPitches": 1,
+        "lastOutcome": "rejected",
+        "lastPitchDate": "2024-08-10",
+        "pitchHistoryLink": "#pitch-history-3"
+      },
+      "assignedTo": "Emily Watson",
+      "source": "The Verge Podcast Team"
+    },
+    {
+      "id": "4",
+      "title": "CES 2025 Event Coverage Opportunity",
+      "type": "event-coverage",
+      "pitchSent": "2024-11-12",
+      "conversation": "2",
+      "status": "accepted",
+      "date": "2024-11-12",
+      "clientName": "EcoEnergy Corp",
+      "matchedClients": [
+        {
+          "id": "2",
+          "name": "EcoEnergy Corp",
+          "matchScore": 88,
+          "tags": ["Sustainability", "Events", "Tech"]
+        }
+      ],
+      "priority": "high",
+      "description": "CES 2025 media coverage opportunity for green technology companies.",
+      "pitchHistory": {
+        "similarPitches": 4,
+        "lastOutcome": "accepted",
+        "lastPitchDate": "2024-01-08",
+        "pitchHistoryLink": "#pitch-history-4"
+      },
+      "assignedTo": "Sarah Johnson",
+      "source": "CES Media Relations"
+    },
+    {
+      "id": "5",
+      "title": "Wired Editorial Opening - Innovation Spotlight",
+      "type": "editorial-opening",
+      "pitchSent": "2024-11-11",
+      "conversation": "2",
+      "status": "accepted",
+      "date": "2024-11-11",
+      "clientName": "Alpha Industries",
+      "matchedClients": [
+        {
+          "id": "3",
+          "name": "Alpha Industries",
+          "matchScore": 85,
+          "tags": ["Technology", "Innovation"]
+        }
+      ],
+      "priority": "high",
+      "description": "Wired magazine seeking innovative tech companies for Q1 2025 feature.",
+      "pitchHistory": {
+        "similarPitches": 2,
+        "lastOutcome": "accepted",
+        "lastPitchDate": "2024-07-22",
+        "pitchHistoryLink": "#pitch-history-5"
+      },
+      "assignedTo": "Michael Chen",
+      "source": "Wired Editorial Team"
+    },
+    {
+      "id": "6",
+      "title": "Bloomberg Media Request - Market Analysis",
+      "type": "media-request",
+      "pitchSent": "2024-11-10",
+      "conversation": "2",
+      "status": "rejected",
+      "date": "2024-11-10",
+      "clientName": "Media Solutions",
+      "matchedClients": [
+        {
+          "id": "4",
+          "name": "Media Solutions",
+          "matchScore": 72,
+          "tags": ["Media", "Business"]
+        }
+      ],
+      "priority": "medium",
+      "description": "Bloomberg requesting market analysis from industry leaders.",
+      "pitchHistory": {
+        "similarPitches": 1,
+        "lastOutcome": "rejected",
+        "lastPitchDate": "2024-06-05",
+        "pitchHistoryLink": "#pitch-history-6"
+      },
+      "assignedTo": "Emily Watson",
+      "source": "Bloomberg Media"
+    },
+    {
+      "id": "7",
+      "title": "SXSW 2025 Podcast Invite - Startup Stories",
+      "type": "podcast-invite",
+      "pitchSent": "2024-11-09",
+      "conversation": "3",
+      "status": "rejected",
+      "date": "2024-11-09",
+      "clientName": "Alpha Industries",
+      "matchedClients": [
+        {
+          "id": "3",
+          "name": "Alpha Industries",
+          "matchScore": 80,
+          "tags": ["Technology", "Startups", "Events"]
+        }
+      ],
+      "priority": "low",
+      "description": "SXSW podcast seeking startup founders for 2025 conference coverage.",
+      "pitchHistory": {
+        "similarPitches": 0,
+        "lastOutcome": null,
+        "lastPitchDate": null,
+        "pitchHistoryLink": null
+      },
+      "assignedTo": "Sarah Johnson",
+      "source": "SXSW Podcast Network"
+    },
+    {
+      "id": "8",
+      "title": "Fast Company Editorial Opening - Leadership",
+      "type": "editorial-opening",
+      "pitchSent": "2024-11-08",
+      "conversation": "1",
+      "status": "considering",
+      "date": "2024-11-08",
+      "clientName": "Campaign Partners",
+      "matchedClients": [
+        {
+          "id": "5",
+          "name": "Campaign Partners",
+          "matchScore": 75,
+          "tags": ["Business", "Leadership"]
+        }
+      ],
+      "priority": "medium",
+      "description": "Fast Company seeking thought leaders for executive leadership series.",
+      "pitchHistory": {
+        "similarPitches": 1,
+        "lastOutcome": "accepted",
+        "lastPitchDate": "2024-05-12",
+        "pitchHistoryLink": "#pitch-history-8"
+      },
+      "assignedTo": "Michael Chen",
+      "source": "Fast Company Editorial"
+    },
+    {
+      "id": "9",
+      "title": "Web Summit 2025 Event Coverage",
+      "type": "event-coverage",
+      "pitchSent": "2024-11-07",
+      "conversation": "2",
+      "status": "accepted",
+      "date": "2024-11-07",
+      "clientName": "Product Co",
+      "matchedClients": [
+        {
+          "id": "6",
+          "name": "Product Co",
+          "matchScore": 90,
+          "tags": ["Technology", "Products", "Events"]
+        }
+      ],
+      "priority": "high",
+      "description": "Web Summit 2025 media coverage opportunity for tech product launches.",
+      "pitchHistory": {
+        "similarPitches": 3,
+        "lastOutcome": "accepted",
+        "lastPitchDate": "2024-11-01",
+        "pitchHistoryLink": "#pitch-history-9"
+      },
+      "assignedTo": "Sarah Johnson",
+      "source": "Web Summit Media"
+    },
+    {
+      "id": "10",
+      "title": "Inc. Magazine Media Request - Growth Stories",
+      "type": "media-request",
+      "pitchSent": "2024-11-06",
+      "conversation": "1",
+      "status": "rejected",
+      "date": "2024-11-06",
+      "clientName": "Product Co",
+      "matchedClients": [
+        {
+          "id": "6",
+          "name": "Product Co",
+          "matchScore": 70,
+          "tags": ["Business", "Growth"]
+        }
+      ],
+      "priority": "medium",
+      "description": "Inc. Magazine requesting growth stories from successful companies.",
+      "pitchHistory": {
+        "similarPitches": 2,
+        "lastOutcome": "rejected",
+        "lastPitchDate": "2024-04-18",
+        "pitchHistoryLink": "#pitch-history-10"
+      },
+      "assignedTo": "Emily Watson",
+      "source": "Inc. Magazine"
+    },
+    {
+      "id": "11",
+      "title": "Harvard Business Review Editorial Opening",
+      "type": "editorial-opening",
+      "pitchSent": "2024-11-05",
+      "conversation": "3",
+      "status": "rejected",
+      "date": "2024-11-05",
+      "clientName": "APAC Partners",
+      "matchedClients": [
+        {
+          "id": "7",
+          "name": "APAC Partners",
+          "matchScore": 68,
+          "tags": ["Business", "Strategy"]
+        }
+      ],
+      "priority": "low",
+      "description": "HBR seeking strategic business insights from APAC region experts.",
+      "pitchHistory": {
+        "similarPitches": 1,
+        "lastOutcome": "rejected",
+        "lastPitchDate": "2024-03-10",
+        "pitchHistoryLink": "#pitch-history-11"
+      },
+      "assignedTo": "Michael Chen",
+      "source": "Harvard Business Review"
+    },
+    {
+      "id": "12",
+      "title": "TechCrunch Podcast Invite - Startup Ecosystem",
+      "type": "podcast-invite",
+      "pitchSent": "2024-11-04",
+      "conversation": "3",
+      "status": "rejected",
+      "date": "2024-11-04",
+      "clientName": "Global Finance Inc",
+      "matchedClients": [
+        {
+          "id": "8",
+          "name": "Global Finance Inc",
+          "matchScore": 65,
+          "tags": ["Finance", "Business"]
+        }
+      ],
+      "priority": "medium",
+      "description": "TechCrunch podcast seeking finance experts for startup ecosystem discussion.",
+      "pitchHistory": {
+        "similarPitches": 0,
+        "lastOutcome": null,
+        "lastPitchDate": null,
+        "pitchHistoryLink": null
+      },
+      "assignedTo": "Emily Watson",
+      "source": "TechCrunch Podcast"
+    }
+  ],
+  "aiSuggestions": [
+    {
+      "id": "1",
+      "title": "High Priority: TechCrunch Editorial Opening",
+      "description": "TechCrunch is actively seeking pitches in the AI/ML space. TechCorp Solutions matches their current editorial focus with 95% match score.",
+      "priority": "high",
+      "status": "considering",
+      "clientName": "TechCorp Solutions",
+      "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=faces",
+      "reason": "High conversion potential - 3 similar pitches accepted previously",
+      "opportunityType": "editorial-opening",
+      "matchScore": 95
+    },
+    {
+      "id": "2",
+      "title": "High Priority: Forbes Media Request - Follow-up Required",
+      "description": "EcoEnergy Corp has accepted your initial pitch. Follow up within 48 hours for best results. 92% client match score.",
+      "priority": "high",
+      "status": "accepted",
+      "clientName": "EcoEnergy Corp",
+      "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=faces",
+      "reason": "Immediate action required - accepted status with 2 similar successful pitches",
+      "opportunityType": "media-request",
+      "matchScore": 92
+    }
+  ],
+  "statusCounts": {
+    "considering": 1,
+    "drafted": 1,
+    "sent": 1,
+    "rejected": 5,
+    "accepted": 3,
+    "all": 12
+  },
+  "opportunityTypeCounts": {
+    "media-request": 4,
+    "editorial-opening": 4,
+    "podcast-invite": 3,
+    "event-coverage": 2
+  }
+}

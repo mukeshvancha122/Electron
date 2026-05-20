@@ -1,0 +1,108 @@
+{
+  "featuredTemplates": [
+    {
+      "id": "1",
+      "title": "Press Release Pitch",
+      "subtitle": "Professional Format",
+      "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=300&fit=crop&crop=faces",
+      "type": "press-release",
+      "status": "available"
+    },
+    {
+      "id": "2",
+      "title": "Influencer Outreach",
+      "subtitle": "Accepted",
+      "description": "Template praised for its engaging tone and effective communication style",
+      "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=300&fit=crop&crop=faces",
+      "type": "influencer",
+      "status": "accepted"
+    },
+    {
+      "id": "3",
+      "title": "Event Announcement",
+      "subtitle": "Accepted",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop",
+      "type": "event",
+      "status": "accepted"
+    }
+  ],
+  "templatesByType": [
+    {
+      "id": "4",
+      "title": "Email Pitch",
+      "type": "email",
+      "preview": "document",
+      "image": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "5",
+      "title": "Email Invitation",
+      "type": "email",
+      "preview": "document",
+      "aiPowered": true,
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "6",
+      "title": "Excel Campaign",
+      "type": "excel",
+      "preview": "document",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop"
+    }
+  ],
+  "clientSpecificTemplates": [
+    {
+      "id": "7",
+      "clientName": "EcoCorp",
+      "title": "Client Brandcase Pitch",
+      "tone": "Tone: Professional",
+      "description": "Tone: Professional living standards - Q2 Report"
+    },
+    {
+      "id": "8",
+      "clientName": "TechCrunch",
+      "title": "Product Launch Pitch",
+      "tone": "Tone: Authentic",
+      "description": "Tone: Real and engaging content - Q3 Report"
+    },
+    {
+      "id": "9",
+      "clientName": "TechCrunch",
+      "title": "Client Business Leaders Pitch",
+      "tone": "Tone: Allowed",
+      "description": "Tone: Radical and engaging editorial - Q4 Report"
+    }
+  ],
+  "tonePresets": [
+    {
+      "id": "10",
+      "title": "Formal & Corporate",
+      "subtitle": "Professional communication style",
+      "icon": "G",
+      "iconColor": "grey"
+    },
+    {
+      "id": "11",
+      "title": "Friendly & Engaging",
+      "subtitle": "Warm and approachable tone",
+      "icon": "G",
+      "iconColor": "grey"
+    },
+    {
+      "id": "12",
+      "title": "Professional & Corporate",
+      "subtitle": "Business-focused messaging",
+      "icon": "square",
+      "iconColor": "blue"
+    },
+    {
+      "id": "13",
+      "title": "Bold Innovative",
+      "subtitle": "Creative and forward-thinking",
+      "icon": "square",
+      "iconColor": "orange"
+    }
+  ],
+  "categories": ["All", "Tone", "Social Release", "Social Media", "Blog Pitch", "Tone Presets"]
+}
+

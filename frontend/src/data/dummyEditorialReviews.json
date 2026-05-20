@@ -1,0 +1,108 @@
+{
+  "submissions": [
+    {
+      "id": "1",
+      "title": "Q4 Product Launch - AI Feature",
+      "author": {
+        "name": "Brady Redd",
+        "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=faces",
+        "role": "Content Writer"
+      },
+      "description": "Comprehensive pitch for Q4 product launch focusing on new AI features and capabilities",
+      "submittedDate": "2024-11-15",
+      "overview": "15 Overview",
+      "status": "pending",
+      "priority": "high"
+    },
+    {
+      "id": "2",
+      "title": "TechCorp Media Outreach",
+      "author": {
+        "name": "Sarah Johnson",
+        "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=faces",
+        "role": "PR Manager"
+      },
+      "description": "Media outreach campaign for TechCorp's latest innovation announcement",
+      "submittedDate": "2024-11-14",
+      "overview": "12 Overview",
+      "status": "in-review",
+      "priority": "medium"
+    },
+    {
+      "id": "3",
+      "title": "EcoEnergy Sustainability Report",
+      "author": {
+        "name": "Michael Chen",
+        "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=faces",
+        "role": "Content Strategist"
+      },
+      "description": "Annual sustainability report pitch for EcoEnergy Corp highlighting environmental initiatives",
+      "submittedDate": "2024-11-13",
+      "overview": "8 Overview",
+      "status": "approved",
+      "priority": "high"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "1",
+      "submissionId": "1",
+      "assignee": {
+        "name": "Becka Bloom",
+        "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=faces",
+        "role": "Senior Editor"
+      },
+      "status": "approved",
+      "lastUpdated": "Today",
+      "comments": "Great work on the AI feature pitch. Approved with minor suggestions.",
+      "reviewDate": "2024-11-15"
+    },
+    {
+      "id": "2",
+      "submissionId": "1",
+      "assignee": {
+        "name": "Becka Bloom",
+        "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=faces",
+        "role": "Senior Editor"
+      },
+      "status": "pending",
+      "lastUpdated": "Yesterday",
+      "comments": "",
+      "reviewDate": "2024-11-14"
+    },
+    {
+      "id": "3",
+      "submissionId": "2",
+      "assignee": {
+        "name": "David Martinez",
+        "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=faces",
+        "role": "Editor"
+      },
+      "status": "in-review",
+      "lastUpdated": "2 hours ago",
+      "comments": "Reviewing content structure and messaging",
+      "reviewDate": "2024-11-14"
+    },
+    {
+      "id": "4",
+      "submissionId": "3",
+      "assignee": {
+        "name": "Emily Watson",
+        "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop&crop=faces",
+        "role": "Lead Editor"
+      },
+      "status": "approved",
+      "lastUpdated": "Today",
+      "comments": "Excellent sustainability report. Ready for publication.",
+      "reviewDate": "2024-11-13"
+    }
+  ],
+  "stats": {
+    "totalSubmissions": 24,
+    "pending": 8,
+    "inReview": 6,
+    "approved": 7,
+    "rejected": 3
+  }
+}
+

@@ -1,0 +1,211 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(0, 31, 63, 0.85) 0%, rgba(0, 21, 41, 0.75) 100%);
+  backdrop-filter: blur(12px) saturate(180%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+  animation: fadeIn var(--transition-base);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.modal-content {
+  background: var(--bg-primary);
+  border-radius: 0.75rem;
+  width: 100%;
+  max-width: 420px;
+  max-height: 90vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 
+    0 8px 16px -4px rgba(0, 31, 63, 0.15),
+    0 4px 8px -2px rgba(0, 31, 63, 0.1);
+  animation: slideUp var(--transition-slow);
+  position: relative;
+  border: 1.5px solid var(--color-accent);
+}
+
+/* Wider modal for edit client form */
+.modal-content--edit-client {
+  max-width: 600px !important;
+}
+
+/* Wider modal for edit prompt */
+.modal-content--edit-prompt {
+  max-width: 700px !important;
+}
+
+/* Wider modal for add client form */
+.modal-content:has(.client-add-form) {
+  max-width: 600px !important;
+}
+
+/* Allow wider modals when needed */
+.modal-content--wide {
+  max-width: 90vw !important;
+  max-width: 1200px !important;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 1.25rem 1.25rem 0.75rem 1.25rem;
+  border-bottom: 1px solid var(--border-light);
+  min-height: auto;
+}
+
+.modal-header-text:empty + .modal-close {
+  margin-left: auto;
+}
+
+.modal-header:has(.modal-header-text:empty) {
+  border-bottom: none;
+  padding-bottom: 0.5rem;
+}
+
+.modal-header-text {
+  flex: 1;
+  padding-right: 1rem;
+}
+
+.modal-header:has(.modal-header-text:empty) {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.modal-title {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary);
+  margin: 0 0 0.5rem 0;
+  line-height: 1.3;
+  font-family: var(--font-family-display);
+  letter-spacing: -0.01em;
+}
+
+.modal-description {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.6;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-tertiary);
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-base);
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+}
+
+.modal-close:hover {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.modal-close:focus-visible {
+  outline: 2px solid #007bff;
+  outline-offset: 2px;
+}
+
+.modal-body {
+  padding: 1.25rem;
+  overflow: visible;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background: var(--bg-primary);
+}
+
+/* Scrollable modal body for forms */
+.modal-body:has(.client-edit-form),
+.modal-body:has(.client-add-form),
+.modal-body:has(.client-form) {
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+  padding-bottom: 0;
+}
+
+.modal-body:has(.client-edit-form)::-webkit-scrollbar,
+.modal-body:has(.client-add-form)::-webkit-scrollbar,
+.modal-body:has(.client-form)::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+/* Alternative approach for browsers that don't support :has() */
+.modal-body-scrollable {
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding-bottom: 0;
+}
+
+.modal-body-scrollable::-webkit-scrollbar {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .modal-content {
+    max-width: 100%;
+    border-radius: 0.75rem 0.75rem 0 0;
+    max-height: 95vh;
+  }
+
+  .modal-header {
+    padding: 1.25rem 1.25rem 0.75rem 1.25rem;
+  }
+
+  .modal-body {
+    padding: 1.25rem;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .modal-overlay,
+  .modal-content {
+    animation: none;
+  }
+}
+

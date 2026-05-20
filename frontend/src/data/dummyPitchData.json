@@ -1,0 +1,21 @@
+{
+  "mediaOpportunities": [
+    {
+      "id": "1",
+      "text": "Hi! I'm a contributing editor at Green News and we're looking for",
+      "attachedFile": null,
+      "createdAt": "2024-01-15T10:30:00Z"
+    }
+  ],
+  "aiDrafts": [
+    {
+      "id": "1",
+      "clientId": "1",
+      "content": "Dear Editor,\n\nI hope this email finds you well. I am reaching out on behalf of Becca Bloom, a Los Angeles lifestyle influencer and former fashion magazine editor who has been making waves in the organization and storage space.\n\nBecca's unique background combines her editorial experience with her passion for practical organization solutions. Her innovative approach to under-desk storage systems has caught the attention of major publications, including Vogue, which featured her as \"A rising star in under-desk storage systems.\"\n\nWe believe Becca's story would be a perfect fit for Green News, especially given your focus on sustainable living and practical solutions. She can speak to:\n\n- Sustainable organization practices\n- Minimalist lifestyle approaches\n- The intersection of fashion and functionality\n- Her journey from fashion editor to organization expert\n\nWe would be delighted to arrange an interview or provide additional information. Please let us know if you would like to learn more.\n\nBest regards,\nAEGIS.AI Team",
+      "format": "text",
+      "createdAt": "2024-01-15T11:00:00Z",
+      "status": "completed"
+    }
+  ]
+}
+

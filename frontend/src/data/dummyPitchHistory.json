@@ -1,0 +1,152 @@
+{
+  "pitches": [
+    {
+      "id": "1",
+      "title": "Client",
+      "conversionStatus": "2521",
+      "lastModified": "2024-11-08",
+      "status": "completed",
+      "tags": ["Tech", "B2B"],
+      "version": 1,
+      "createdDate": "2024-10-15",
+      "clientName": "TechCorp Solutions",
+      "description": "Initial pitch for enterprise technology solutions",
+      "content": "This pitch focuses on innovative technology solutions for enterprise clients...",
+      "metrics": {
+        "views": 1250,
+        "opens": 890,
+        "responses": 45,
+        "conversions": 12
+      },
+      "targetAudience": "Enterprise CTOs and IT Directors",
+      "channels": ["Email", "LinkedIn"]
+    },
+    {
+      "id": "2",
+      "title": "Project Alpha",
+      "conversionStatus": "2021",
+      "lastModified": "2024-11-08",
+      "status": "completed",
+      "tags": ["Product Launch"],
+      "version": 1,
+      "createdDate": "2024-10-20",
+      "clientName": "Alpha Industries",
+      "description": "Product launch campaign for new software platform",
+      "content": "Project Alpha represents a groundbreaking approach to software development...",
+      "metrics": {
+        "views": 2100,
+        "opens": 1500,
+        "responses": 78,
+        "conversions": 25
+      },
+      "targetAudience": "Software Developers and Product Managers",
+      "channels": ["Email", "Twitter", "LinkedIn"]
+    },
+    {
+      "id": "3",
+      "title": "Q4 Product Launch - AI Feature",
+      "conversionStatus": "T84S",
+      "lastModified": "7M",
+      "status": "pending",
+      "tags": ["AI", "Product"],
+      "version": 2
+    },
+    {
+      "id": "4",
+      "title": "TechCorp Inc.",
+      "conversionStatus": "2024-11-05",
+      "lastModified": "",
+      "status": "won",
+      "conversionRate": 75,
+      "tags": ["Enterprise"],
+      "version": 3
+    },
+    {
+      "id": "5",
+      "title": "Client",
+      "conversionStatus": "Won (75%)",
+      "lastModified": "",
+      "status": "won",
+      "conversionRate": 75,
+      "tags": ["B2B"],
+      "version": 1
+    },
+    {
+      "id": "6",
+      "title": "GlobalBiz Solutions",
+      "conversionStatus": "2024-12-11",
+      "lastModified": "2024-25-05",
+      "status": "pending",
+      "tags": ["Global", "Enterprise"],
+      "version": 1
+    },
+    {
+      "id": "7",
+      "title": "Partnership Proposal - APAC ADCR",
+      "conversionStatus": "Lost (10%)",
+      "lastModified": "",
+      "status": "lost",
+      "conversionRate": 10,
+      "tags": ["Partnership", "APAC"],
+      "version": 1
+    },
+    {
+      "id": "8",
+      "title": "Lifestyle Brands",
+      "conversionStatus": "Pending 40%",
+      "lastModified": "",
+      "status": "pending",
+      "conversionRate": 40,
+      "tags": ["Lifestyle", "Brand"],
+      "version": 2
+    },
+    {
+      "id": "9",
+      "title": "Media Outreach - Holiday Guide EcoEnergy Corp",
+      "conversionStatus": "Won (90%)",
+      "lastModified": "",
+      "status": "won",
+      "conversionRate": 90,
+      "tags": ["Media", "Holiday", "Energy"],
+      "version": 2,
+      "createdDate": "2024-11-01",
+      "clientName": "EcoEnergy Corp",
+      "description": "Holiday season media outreach campaign",
+      "content": "This holiday guide highlights EcoEnergy's commitment to sustainable practices...",
+      "metrics": {
+        "views": 3500,
+        "opens": 2800,
+        "responses": 320,
+        "conversions": 288
+      },
+      "targetAudience": "Environmental Journalists and Media Outlets",
+      "channels": ["Email", "Press Release", "Social Media"]
+    },
+    {
+      "id": "10",
+      "title": "Follow-up - Q3 Report",
+      "conversionStatus": "Hecw 18-18)",
+      "lastModified": "",
+      "status": "pending",
+      "tags": ["Follow-up", "Q3"],
+      "version": 3,
+      "createdDate": "2024-11-15",
+      "clientName": "Global Finance Inc",
+      "description": "Quarterly follow-up report for Q3 performance",
+      "content": "This Q3 report provides comprehensive insights into our financial performance...",
+      "metrics": {
+        "views": 980,
+        "opens": 650,
+        "responses": 45,
+        "conversions": 12
+      },
+      "targetAudience": "Financial Analysts and Investors",
+      "channels": ["Email", "LinkedIn"]
+    }
+  ],
+  "filters": {
+    "statuses": ["All", "Won", "Lost", "Pending", "Completed"],
+    "tags": ["Tech", "B2B", "Product Launch", "AI", "Enterprise", "Global", "Partnership", "APAC", "Lifestyle", "Brand", "Media", "Holiday", "Energy", "Follow-up", "Q3"]
+  }
+}
+

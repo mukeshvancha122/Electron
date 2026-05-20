@@ -1,0 +1,28 @@
+.separator {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 1.5rem 0;
+  gap: 1rem;
+  position: relative;
+}
+
+.separator__line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #E0E0E0, transparent);
+}
+
+.separator__text {
+  font-size: 0.75rem;
+  color: #999999;
+  white-space: nowrap;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0 0.75rem;
+  background: #FFFFFF;
+  position: relative;
+  z-index: 1;
+}
+

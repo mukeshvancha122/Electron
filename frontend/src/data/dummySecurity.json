@@ -1,0 +1,92 @@
+{
+  "securityPosture": {
+    "score": 92,
+    "status": "secure",
+    "lastScan": "Just Now"
+  },
+  "complianceStatus": [
+    {
+      "id": "google-analytics",
+      "name": "Google Analytics",
+      "subtitle": "Compliance",
+      "encryption": "All Data Encrypted (AES-256)",
+      "status": "enabled",
+      "statusText": "Enabled for All Users"
+    }
+  ],
+  "recentActivity": [
+    {
+      "id": "1",
+      "event": "Campaign Nina",
+      "status": "Completed",
+      "date": "2024-01-15",
+      "type": "success"
+    },
+    {
+      "id": "2",
+      "event": "Login from New Device",
+      "status": "Warning",
+      "date": "2024-01-14",
+      "type": "warning"
+    },
+    {
+      "id": "3",
+      "event": "Influencer Falls",
+      "status": "Completed",
+      "date": "2024-01-13",
+      "type": "success"
+    },
+    {
+      "id": "4",
+      "event": "Password Change",
+      "status": "Cancel",
+      "date": "2024-01-12",
+      "type": "cancel"
+    },
+    {
+      "id": "5",
+      "event": "Influencer Outecrasiach",
+      "status": "Cancel",
+      "date": "2024-01-11",
+      "type": "cancel"
+    },
+    {
+      "id": "6",
+      "event": "Password Reset Request",
+      "status": "Completed",
+      "date": "2024-01-10",
+      "type": "success"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "1",
+      "title": "Review Access Logs Regularly",
+      "description": "Monitor and review access logs to ensure security compliance",
+      "action": "View Logs",
+      "icon": "arrow-right"
+    },
+    {
+      "id": "2",
+      "title": "Update Password Policy",
+      "description": "Ensure password policies meet current security standards",
+      "action": "Update Policy",
+      "icon": "arrow-up"
+    },
+    {
+      "id": "3",
+      "title": "Enable Two-Factor Authentication",
+      "description": "Add an extra layer of security with 2FA for all users",
+      "action": "Enable 2FA",
+      "icon": "shield"
+    },
+    {
+      "id": "4",
+      "title": "Run Security Audit",
+      "description": "Perform a comprehensive security audit of your system",
+      "action": "Run Audit",
+      "icon": "check"
+    }
+  ]
+}
+

@@ -1,0 +1,148 @@
+{
+  "clients": [
+    {
+      "id": "1",
+      "clientId": "C5001",
+      "name": "Russell Simmons",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=faces",
+      "tags": ["Technology", "Innovation"],
+      "description": "Tech entrepreneur and startup founder with expertise in AI and machine learning.",
+      "bio": "Provides innovative technology solutions and cutting-edge software development services. Leading expert in digital transformation and enterprise solutions.",
+      "industry": "Technology",
+      "status": "Active",
+      "totalPitches": 14,
+      "toneStyle": ["Formal", "Professional", "Friendly"],
+      "availability": "Available",
+      "achievements": [
+        "Past Tech Startup 2020s",
+        "Innovator of the Year 2021",
+        "Tech Leader Award 2022"
+      ],
+      "pressMentions": [
+        "TechCrunch, \"The future of AI startups\"",
+        "Forbes 30 Under 30 (2023)"
+      ],
+      "email": "russell@example.com",
+      "location": "San Francisco, CA",
+      "socialMedia": {
+        "linkedin": "russellsimmons",
+        "twitter": "@russellsimmons"
+      }
+    },
+    {
+      "id": "2",
+      "clientId": "C5002",
+      "name": "Buself Sama",
+      "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop&crop=faces",
+      "tags": ["Technology", "Software"],
+      "description": "Software development and cloud solutions provider.",
+      "bio": "Leading software development company specializing in cloud infrastructure and enterprise applications.",
+      "industry": "Technology",
+      "status": "Active",
+      "totalPitches": 14,
+      "toneStyle": ["Formal", "Technical"],
+      "availability": "Available",
+      "achievements": [
+        "Cloud Innovation Award 2023",
+        "Enterprise Solutions Leader"
+      ],
+      "pressMentions": [],
+      "email": "buself@example.com",
+      "location": "Seattle, WA",
+      "socialMedia": {}
+    },
+    {
+      "id": "3",
+      "clientId": "C5002",
+      "name": "Billo Jassies",
+      "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&crop=faces",
+      "tags": ["Finance", "Banking"],
+      "description": "Financial services and investment management.",
+      "bio": "Premier financial services firm offering comprehensive investment and wealth management solutions.",
+      "industry": "Finance",
+      "status": "Prospect",
+      "totalPitches": 5,
+      "toneStyle": ["Formal", "Professional"],
+      "availability": "Limited",
+      "achievements": [
+        "Top Financial Advisor 2022"
+      ],
+      "pressMentions": [],
+      "email": "billo@example.com",
+      "location": "New York, NY",
+      "socialMedia": {}
+    },
+    {
+      "id": "4",
+      "clientId": "C5005",
+      "name": "Skiller Elasis",
+      "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=faces",
+      "tags": ["Manufacturing", "Industrial"],
+      "description": "High-priority manufacturing and industrial solutions.",
+      "bio": "Advanced manufacturing company specializing in industrial automation and high-precision components.",
+      "industry": "Manufacturing, High-Priority",
+      "status": "Active",
+      "totalPitches": 15,
+      "toneStyle": ["Formal", "Technical", "Professional"],
+      "availability": "Available",
+      "achievements": [
+        "Manufacturing Excellence Award 2023",
+        "Industrial Innovation Leader"
+      ],
+      "pressMentions": [],
+      "email": "skiller@example.com",
+      "location": "Detroit, MI",
+      "socialMedia": {}
+    },
+    {
+      "id": "5",
+      "clientId": "C5004",
+      "name": "Varvan Smith",
+      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&crop=faces",
+      "tags": ["Healthcare", "Medical"],
+      "description": "Healthcare technology and medical device solutions.",
+      "bio": "Innovative healthcare technology company developing cutting-edge medical devices and health solutions.",
+      "industry": "Healthcare",
+      "status": "Active",
+      "totalPitches": 9,
+      "toneStyle": ["Professional", "Compassionate"],
+      "availability": "Available",
+      "achievements": [
+        "Healthcare Innovation Award 2022",
+        "Medical Device Excellence"
+      ],
+      "pressMentions": [],
+      "email": "varvan@example.com",
+      "location": "Boston, MA",
+      "socialMedia": {}
+    },
+    {
+      "id": "6",
+      "clientId": "C5006",
+      "name": "Becca Bloom",
+      "image": "https://media.istockphoto.com/id/1163294201/photo/smiling-confident-businesswoman-posing-with-arms-folded.jpg?s=1024x1024&w=is&k=20&c=sr_osbno38KO61ZPHnKVEEFNkj8DgU0D21AGOWGKSZ4=",
+      "tags": ["Lifestyle", "Philanthropy"],
+      "description": "Los Angeles lifestyle influencer, semi-pro organizer, occasional actress, and former fashion magazine editor.",
+      "bio": "Los Angeles lifestyle influencer, semi-pro organizer, occasional actress, and former fashion magazine editor.",
+      "industry": "Lifestyle",
+      "status": "Active",
+      "totalPitches": 12,
+      "toneStyle": ["Casual", "Friendly", "Engaging"],
+      "availability": "Available",
+      "achievements": [
+        "Refinery Trendsetter of the Year (2023)",
+        "Vogue, \"A rising star in under-desk storage systems\""
+      ],
+      "pressMentions": [
+        "Refinery Trendsetter of the Year (2023)",
+        "Vogue, \"A rising star in under-desk storage systems\""
+      ],
+      "email": "becca@example.com",
+      "location": "Los Angeles, CA",
+      "socialMedia": {
+        "instagram": "@beccabloom",
+        "twitter": "@beccabloom"
+      }
+    }
+  ]
+}

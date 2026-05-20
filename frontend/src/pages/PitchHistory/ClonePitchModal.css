@@ -1,0 +1,201 @@
+.clone-pitch-modal {
+  padding: 0;
+}
+
+.clone-pitches-list {
+  max-height: 60vh;
+  overflow-y: auto;
+  margin: -1.25rem;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+.clone-pitches-list::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+.clone-pitch-item {
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  padding: 1.5rem;
+  border: 1px solid var(--border-light);
+}
+
+.clone-pitch-header {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.clone-original-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.clone-original-title {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary);
+  font-family: var(--font-family-primary);
+}
+
+.clone-original-version {
+  font-size: var(--font-size-xs);
+  color: var(--text-secondary);
+  background: var(--bg-tertiary);
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-weight: var(--font-weight-medium);
+}
+
+.clone-form-group {
+  margin-bottom: 1.25rem;
+}
+
+.clone-form-group:last-of-type {
+  margin-bottom: 0;
+}
+
+.clone-label {
+  display: block;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+  font-family: var(--font-family-primary);
+}
+
+.clone-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  font-size: var(--font-size-sm);
+  font-family: var(--font-family-primary);
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  transition: all var(--transition-base);
+  box-sizing: border-box;
+}
+
+.clone-input:focus {
+  outline: none;
+  border-color: var(--color-highlight);
+  box-shadow: 0 0 0 3px rgba(0, 116, 217, 0.1);
+}
+
+.clone-tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.clone-tag-button {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  font-family: var(--font-family-primary);
+  background: var(--bg-primary);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.clone-tag-button:hover {
+  border-color: var(--color-highlight);
+  color: var(--color-highlight);
+  background: rgba(0, 116, 217, 0.05);
+}
+
+.clone-tag-button-active {
+  background: var(--color-highlight);
+  border-color: var(--color-highlight);
+  color: var(--text-inverse);
+}
+
+.clone-tag-button-active:hover {
+  background: var(--color-highlight-dark);
+  border-color: var(--color-highlight-dark);
+}
+
+.clone-pitch-preview {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.clone-preview-item {
+  display: flex;
+  gap: 0.5rem;
+  font-size: var(--font-size-xs);
+  font-family: var(--font-family-primary);
+}
+
+.clone-preview-label {
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-secondary);
+}
+
+.clone-preview-value {
+  color: var(--text-primary);
+}
+
+.clone-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  padding: 1.25rem 0 0 0;
+  border-top: 1px solid var(--border-light);
+  margin-top: 1rem;
+}
+
+.clone-cancel-button {
+  padding: 0.625rem 1.5rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  font-family: var(--font-family-primary);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.clone-cancel-button:hover {
+  background: var(--bg-tertiary);
+  border-color: var(--border-medium);
+}
+
+.clone-confirm-button {
+  padding: 0.625rem 1.5rem;
+  background: var(--color-highlight);
+  border: 1px solid var(--color-highlight);
+  border-radius: 8px;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  font-family: var(--font-family-primary);
+  color: var(--text-inverse);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.clone-confirm-button:hover {
+  background: var(--color-highlight-dark);
+  border-color: var(--color-highlight-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 116, 217, 0.3);
+}
+
+

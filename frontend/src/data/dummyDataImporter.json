@@ -1,0 +1,127 @@
+{
+  "metrics": {
+    "campaignSuccess": {
+      "current": 72,
+      "previous": 72,
+      "change": 0,
+      "trend": "up"
+    },
+    "opportunitiesGenerated": {
+      "current": 440,
+      "previous": 71,
+      "change": 369,
+      "trend": "up"
+    },
+    "estimatedMediaValue": {
+      "current": 1100000,
+      "previous": 900000,
+      "change": 200000,
+      "trend": "up"
+    }
+  },
+  "importedFiles": [
+    {
+      "id": "1",
+      "fileName": "Campaign. Nuna",
+      "status": "Completed",
+      "date": "2024-01-15",
+      "progress": 100
+    },
+    {
+      "id": "2",
+      "fileName": "Project Alpha",
+      "status": "Completed",
+      "date": "2024-01-14",
+      "progress": 100
+    },
+    {
+      "id": "3",
+      "fileName": "Influencer Fails",
+      "status": "Cancel",
+      "date": "2024-01-13",
+      "progress": 0
+    },
+    {
+      "id": "4",
+      "fileName": "Influencer Outecraslach",
+      "status": "Cancel",
+      "date": "2024-01-12",
+      "progress": 0
+    }
+  ],
+  "services": [
+    {
+      "id": "google-analytics",
+      "name": "Google Analytics",
+      "icon": "analytics",
+      "connected": false
+    },
+    {
+      "id": "social-media",
+      "name": "Social Media",
+      "icon": "social",
+      "connected": false
+    },
+    {
+      "id": "crm-system",
+      "name": "CRM System Integration",
+      "icon": "crm",
+      "connected": false
+    },
+    {
+      "id": "news-wire",
+      "name": "News Wire",
+      "icon": "news",
+      "connected": false
+    }
+  ],
+  "supportedFormats": ["csv", "xlsx", "json"],
+  "currentFile": {
+    "name": "campaign.data.csv",
+    "progress": 95,
+    "status": "processing",
+    "hasErrors": true
+  },
+  "errorLog": [
+    {
+      "id": "1",
+      "timestamp": "2024-11-15 14:32:15",
+      "level": "error",
+      "message": "Failed to map column 'Client Name' - column not found in source file",
+      "file": "campaign.data.csv",
+      "row": 15
+    },
+    {
+      "id": "2",
+      "timestamp": "2024-11-15 14:32:18",
+      "level": "warning",
+      "message": "Missing data in 'Conversion Rate' column for rows 23-25",
+      "file": "campaign.data.csv",
+      "row": 23
+    },
+    {
+      "id": "3",
+      "timestamp": "2024-11-15 14:32:20",
+      "level": "error",
+      "message": "Invalid date format in 'Last Modified' column at row 42",
+      "file": "campaign.data.csv",
+      "row": 42
+    },
+    {
+      "id": "4",
+      "timestamp": "2024-11-15 14:32:22",
+      "level": "info",
+      "message": "AI mapping successfully applied to 85% of fields",
+      "file": "campaign.data.csv",
+      "row": null
+    }
+  ],
+  "aiMappingStatus": {
+    "enabled": false,
+    "lastRun": "2024-11-15 14:30:00",
+    "successRate": 85,
+    "mappedFields": 17,
+    "totalFields": 20
+  }
+}
+

@@ -1,0 +1,2 @@
+export { SignUpModal } from './SignUpModal'
+

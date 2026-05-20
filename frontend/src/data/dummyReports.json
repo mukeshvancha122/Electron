@@ -1,0 +1,141 @@
+{
+  "metrics": {
+    "campaignSuccessRate": {
+      "current": 78,
+      "previous": 62,
+      "change": 16,
+      "trend": "up"
+    },
+    "opportunitiesGenerated": {
+      "current": 440,
+      "previous": 310,
+      "change": 130,
+      "trend": "up"
+    },
+    "estimatedMediaValue": {
+      "current": 1200000,
+      "previous": 900000,
+      "change": 300000,
+      "trend": "up"
+    }
+  },
+  "performanceTrends": [
+    { "month": "Jan", "opportunities": 16, "pitches": 12 },
+    { "month": "Feb", "opportunities": 35, "pitches": 28 },
+    { "month": "Mar", "opportunities": 26, "pitches": 22 },
+    { "month": "Apr", "opportunities": 25, "pitches": 20 },
+    { "month": "May", "opportunities": 20, "pitches": 18 },
+    { "month": "Jun", "opportunities": 28, "pitches": 24 },
+    { "month": "Jul", "opportunities": 32, "pitches": 28 },
+    { "month": "Aug", "opportunities": 38, "pitches": 35 },
+    { "month": "Sep", "opportunities": 42, "pitches": 38 },
+    { "month": "Oct", "opportunities": 45, "pitches": 42 },
+    { "month": "Nov", "opportunities": 48, "pitches": 45 },
+    { "month": "Dec", "opportunities": 52, "pitches": 48 }
+  ],
+  "campaigns": [
+    {
+      "id": "1",
+      "name": "Q1 Product Launch",
+      "pitchesSent": 155,
+      "conversion": 7,
+      "conversionRate": 4.5,
+      "status": "success"
+    },
+    {
+      "id": "2",
+      "name": "Project Alpha",
+      "pitchesSent": 92,
+      "conversion": 1,
+      "conversionRate": 1.1,
+      "status": "success"
+    },
+    {
+      "id": "3",
+      "name": "Q3 Product Launch",
+      "pitchesSent": 180,
+      "conversion": 2,
+      "conversionRate": 1.1,
+      "status": "warning"
+    },
+    {
+      "id": "4",
+      "name": "Influencer Outreach",
+      "pitchesSent": 250,
+      "conversion": 1,
+      "conversionRate": 0.4,
+      "status": "warning"
+    },
+    {
+      "id": "5",
+      "name": "Brand Awareness Campaign",
+      "pitchesSent": 320,
+      "conversion": 2,
+      "conversionRate": 0.6,
+      "status": "warning"
+    },
+    {
+      "id": "6",
+      "name": "Holiday Campaign",
+      "pitchesSent": 450,
+      "conversion": 3,
+      "conversionRate": 0.7,
+      "status": "danger"
+    }
+  ],
+  "reportMetrics": [
+    "Campaign Success Rate",
+    "Opportunities Generated",
+    "Estimated Media Value",
+    "Pitch Conversion Rate",
+    "Client Engagement",
+    "Response Time",
+    "Media Mentions",
+    "Social Media Reach"
+  ],
+  "conversionByChannel": [
+    { "channel": "Email", "conversions": 45, "percentage": 35 },
+    { "channel": "LinkedIn", "conversions": 38, "percentage": 30 },
+    { "channel": "Twitter", "conversions": 25, "percentage": 20 },
+    { "channel": "Direct", "conversions": 15, "percentage": 12 },
+    { "channel": "Other", "conversions": 5, "percentage": 3 }
+  ],
+  "campaignPerformance": [
+    { "campaign": "Q1 Product Launch", "value": 155, "target": 150 },
+    { "campaign": "Project Alpha", "value": 92, "target": 100 },
+    { "campaign": "Q3 Product Launch", "value": 180, "target": 200 },
+    { "campaign": "Influencer Outreach", "value": 250, "target": 300 },
+    { "campaign": "Brand Awareness", "value": 320, "target": 350 },
+    { "campaign": "Holiday Campaign", "value": 450, "target": 500 }
+  ],
+  "monthlyRevenue": [
+    { "month": "Jan", "revenue": 45000 },
+    { "month": "Feb", "revenue": 52000 },
+    { "month": "Mar", "revenue": 48000 },
+    { "month": "Apr", "revenue": 55000 },
+    { "month": "May", "revenue": 62000 },
+    { "month": "Jun", "revenue": 58000 },
+    { "month": "Jul", "revenue": 65000 },
+    { "month": "Aug", "revenue": 72000 },
+    { "month": "Sep", "revenue": 68000 },
+    { "month": "Oct", "revenue": 75000 },
+    { "month": "Nov", "revenue": 82000 },
+    { "month": "Dec", "revenue": 89000 }
+  ],
+  "clientEngagement": [
+    { "client": "Tech Corp", "engagement": 92, "status": "high" },
+    { "client": "Media Inc", "engagement": 78, "status": "medium" },
+    { "client": "StartupXYZ", "engagement": 65, "status": "medium" },
+    { "client": "BrandCo", "engagement": 85, "status": "high" },
+    { "client": "Enterprise Ltd", "engagement": 55, "status": "low" }
+  ],
+  "responseTime": [
+    { "period": "Week 1", "avgHours": 4.2 },
+    { "period": "Week 2", "avgHours": 3.8 },
+    { "period": "Week 3", "avgHours": 5.1 },
+    { "period": "Week 4", "avgHours": 4.5 },
+    { "period": "Week 5", "avgHours": 3.9 },
+    { "period": "Week 6", "avgHours": 4.3 }
+  ]
+}
+
